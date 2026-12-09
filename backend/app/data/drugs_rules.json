@@ -1,0 +1,258 @@
+{
+  "salts": {
+    "paracetamol": {
+      "canonical_name": "Paracetamol (Acetaminophen)",
+      "drug_class": "analgesic_antipyretic",
+      "max_single_mg": 1000,
+      "max_daily_mg": 4000,
+      "plain_purpose": "Fever and pain relief"
+    },
+    "ibuprofen": {
+      "canonical_name": "Ibuprofen",
+      "drug_class": "nsaid",
+      "max_single_mg": 800,
+      "max_daily_mg": 2400,
+      "plain_purpose": "Pain and inflammation relief"
+    },
+    "diclofenac": {
+      "canonical_name": "Diclofenac",
+      "drug_class": "nsaid",
+      "max_single_mg": 75,
+      "max_daily_mg": 150,
+      "plain_purpose": "Joint and muscle pain relief"
+    },
+    "aspirin": {
+      "canonical_name": "Aspirin (Acetylsalicylic Acid)",
+      "drug_class": "antiplatelet_nsaid",
+      "max_single_mg": 1000,
+      "max_daily_mg": 4000,
+      "plain_purpose": "Heart clot prevention (low dose) or pain relief"
+    },
+    "clopidogrel": {
+      "canonical_name": "Clopidogrel",
+      "drug_class": "antiplatelet",
+      "max_single_mg": 300,
+      "max_daily_mg": 300,
+      "plain_purpose": "Prevents blood clots in heart/stroke care"
+    },
+    "warfarin": {
+      "canonical_name": "Warfarin",
+      "drug_class": "anticoagulant",
+      "max_single_mg": 10,
+      "max_daily_mg": 15,
+      "plain_purpose": "Blood thinner"
+    },
+    "amlodipine": {
+      "canonical_name": "Amlodipine",
+      "drug_class": "antihypertensive",
+      "max_single_mg": 10,
+      "max_daily_mg": 10,
+      "plain_purpose": "Blood pressure control"
+    },
+    "telmisartan": {
+      "canonical_name": "Telmisartan",
+      "drug_class": "antihypertensive",
+      "max_single_mg": 80,
+      "max_daily_mg": 80,
+      "plain_purpose": "Blood pressure and kidney protection"
+    },
+    "atenolol": {
+      "canonical_name": "Atenolol",
+      "drug_class": "antihypertensive",
+      "max_single_mg": 100,
+      "max_daily_mg": 100,
+      "plain_purpose": "Blood pressure and heart rate control"
+    },
+    "metformin": {
+      "canonical_name": "Metformin",
+      "drug_class": "antidiabetic",
+      "max_single_mg": 1000,
+      "max_daily_mg": 2550,
+      "plain_purpose": "Blood sugar control for diabetes"
+    },
+    "glimepiride": {
+      "canonical_name": "Glimepiride",
+      "drug_class": "antidiabetic_sulfonylurea",
+      "max_single_mg": 8,
+      "max_daily_mg": 8,
+      "plain_purpose": "Lowers blood sugar (watch for low sugar)"
+    },
+    "atorvastatin": {
+      "canonical_name": "Atorvastatin",
+      "drug_class": "statin",
+      "max_single_mg": 80,
+      "max_daily_mg": 80,
+      "plain_purpose": "Cholesterol control"
+    },
+    "amoxicillin": {
+      "canonical_name": "Amoxicillin",
+      "drug_class": "antibiotic_penicillin",
+      "max_single_mg": 1000,
+      "max_daily_mg": 3000,
+      "plain_purpose": "Bacterial infection antibiotic"
+    },
+    "clavulanic_acid": {
+      "canonical_name": "Clavulanic Acid",
+      "drug_class": "beta_lactamase_inhibitor",
+      "max_single_mg": 125,
+      "max_daily_mg": 375,
+      "plain_purpose": "Helps amoxicillin fight resistant bacteria"
+    },
+    "azithromycin": {
+      "canonical_name": "Azithromycin",
+      "drug_class": "antibiotic_macrolide",
+      "max_single_mg": 500,
+      "max_daily_mg": 500,
+      "plain_purpose": "Bacterial infection antibiotic"
+    },
+    "pantoprazole": {
+      "canonical_name": "Pantoprazole",
+      "drug_class": "ppi",
+      "max_single_mg": 40,
+      "max_daily_mg": 80,
+      "plain_purpose": "Reduces stomach acid"
+    },
+    "omeprazole": {
+      "canonical_name": "Omeprazole",
+      "drug_class": "ppi",
+      "max_single_mg": 40,
+      "max_daily_mg": 80,
+      "plain_purpose": "Reduces stomach acid"
+    },
+    "cetirizine": {
+      "canonical_name": "Cetirizine",
+      "drug_class": "antihistamine",
+      "max_single_mg": 10,
+      "max_daily_mg": 10,
+      "plain_purpose": "Allergy and cold relief (may cause drowsiness)"
+    }
+  },
+  "brand_aliases": {
+    "dolo": [{"salt": "paracetamol", "default_mg": 650}],
+    "dolo 650": [{"salt": "paracetamol", "default_mg": 650}],
+    "crocin": [{"salt": "paracetamol", "default_mg": 500}],
+    "calpol": [{"salt": "paracetamol", "default_mg": 500}],
+    "pacimol": [{"salt": "paracetamol", "default_mg": 500}],
+    "tylenol": [{"salt": "paracetamol", "default_mg": 500}],
+    "combiflam": [
+      {"salt": "ibuprofen", "default_mg": 400},
+      {"salt": "paracetamol", "default_mg": 325}
+    ],
+    "brufen": [{"salt": "ibuprofen", "default_mg": 400}],
+    "advil": [{"salt": "ibuprofen", "default_mg": 200}],
+    "voveran": [{"salt": "diclofenac", "default_mg": 50}],
+    "ecosprin": [{"salt": "aspirin", "default_mg": 75}],
+    "disprin": [{"salt": "aspirin", "default_mg": 325}],
+    "clopivas": [{"salt": "clopidogrel", "default_mg": 75}],
+    "plavix": [{"salt": "clopidogrel", "default_mg": 75}],
+    "coumadin": [{"salt": "warfarin", "default_mg": 5}],
+    "amlong": [{"salt": "amlodipine", "default_mg": 5}],
+    "stamlo": [{"salt": "amlodipine", "default_mg": 5}],
+    "telma": [{"salt": "telmisartan", "default_mg": 40}],
+    "telmikind": [{"salt": "telmisartan", "default_mg": 40}],
+    "aten": [{"salt": "atenolol", "default_mg": 50}],
+    "glycomet": [{"salt": "metformin", "default_mg": 500}],
+    "glucophage": [{"salt": "metformin", "default_mg": 500}],
+    "amaryl": [{"salt": "glimepiride", "default_mg": 2}],
+    "atorva": [{"salt": "atorvastatin", "default_mg": 10}],
+    "lipitor": [{"salt": "atorvastatin", "default_mg": 10}],
+    "augmentin": [
+      {"salt": "amoxicillin", "default_mg": 500},
+      {"salt": "clavulanic_acid", "default_mg": 125}
+    ],
+    "moxikind": [
+      {"salt": "amoxicillin", "default_mg": 500},
+      {"salt": "clavulanic_acid", "default_mg": 125}
+    ],
+    "azithral": [{"salt": "azithromycin", "default_mg": 500}],
+    "pan 40": [{"salt": "pantoprazole", "default_mg": 40}],
+    "pantocid": [{"salt": "pantoprazole", "default_mg": 40}],
+    "omez": [{"salt": "omeprazole", "default_mg": 20}],
+    "zyrtec": [{"salt": "cetirizine", "default_mg": 10}],
+    "okacet": [{"salt": "cetirizine", "default_mg": 10}]
+  },
+  "salt_synonyms": {
+    "acetaminophen": "paracetamol",
+    "paracetamol": "paracetamol",
+    "acetylsalicylic acid": "aspirin",
+    "aspirin": "aspirin",
+    "ibuprofen": "ibuprofen",
+    "diclofenac": "diclofenac",
+    "clopidogrel": "clopidogrel",
+    "warfarin": "warfarin",
+    "amlodipine": "amlodipine",
+    "telmisartan": "telmisartan",
+    "atenolol": "atenolol",
+    "metformin": "metformin",
+    "glimepiride": "glimepiride",
+    "atorvastatin": "atorvastatin",
+    "amoxicillin": "amoxicillin",
+    "clavulanate": "clavulanic_acid",
+    "clavulanic acid": "clavulanic_acid",
+    "azithromycin": "azithromycin",
+    "pantoprazole": "pantoprazole",
+    "omeprazole": "omeprazole",
+    "cetirizine": "cetirizine"
+  },
+  "interactions": [
+    {
+      "salts_or_classes": ["nsaid", "anticoagulant"],
+      "severity": "critical",
+      "title": "High Bleeding Risk (NSAID + Blood Thinner)",
+      "advice": "Combining an NSAID painkiller with a blood thinner significantly raises stomach and internal bleeding risk. Confirm with a doctor before taking."
+    },
+    {
+      "salts_or_classes": ["nsaid", "antiplatelet"],
+      "severity": "critical",
+      "title": "Increased Bleeding Risk (NSAID + Antiplatelet)",
+      "advice": "Taking an NSAID alongside an antiplatelet increases GI bleeding risk and may blunt heart protection. Confirm with your prescriber."
+    },
+    {
+      "salts_or_classes": ["nsaid", "antiplatelet_nsaid"],
+      "severity": "critical",
+      "title": "Duplicate NSAID / Bleeding Risk",
+      "advice": "Combining ibuprofen/diclofenac with aspirin increases stomach ulcer and bleeding risk. Confirm with a pharmacist."
+    },
+    {
+      "salts_or_classes": ["nsaid", "antihypertensive"],
+      "severity": "warning",
+      "title": "Reduced Blood Pressure Control (NSAID + BP Medicine)",
+      "advice": "NSAIDs can reduce the effectiveness of blood pressure medicines and strain kidneys, especially in older adults."
+    },
+    {
+      "salts_or_classes": ["antiplatelet", "anticoagulant"],
+      "severity": "critical",
+      "title": "Dual Blood-Thinner Bleeding Risk",
+      "advice": "Using both an antiplatelet and anticoagulant requires explicit cardiologist supervision due to severe bleeding risk."
+    },
+    {
+      "salts_or_classes": ["nsaid", "nsaid"],
+      "severity": "critical",
+      "title": "Duplicate NSAID Painkiller Class",
+      "advice": "Two NSAID painkillers should not be combined without explicit medical direction due to stomach and kidney injury risk."
+    }
+  ],
+  "symptom_escalations": [
+    {
+      "keywords": ["dizzy", "dizziness", "lightheaded", "faint", "fainting", "vertigo"],
+      "trigger_classes": ["antihypertensive", "antidiabetic_sulfonylurea"],
+      "severity": "critical",
+      "title": "Dizziness With BP / Sugar Medication",
+      "advice": "Dizziness while taking blood pressure or blood sugar medication may signal low BP or hypoglycemia. Check vitals and contact a doctor BEFORE giving the next dose."
+    },
+    {
+      "keywords": ["bleeding", "blood in stool", "black stool", "bruising", "gum bleed"],
+      "trigger_classes": ["anticoagulant", "antiplatelet", "antiplatelet_nsaid", "nsaid"],
+      "severity": "critical",
+      "title": "Possible Bleeding Sign",
+      "advice": "Unusual bleeding or bruising while on blood thinners or NSAIDs requires urgent clinical evaluation."
+    },
+    {
+      "keywords": ["chest pain", "shortness of breath", "difficulty breathing", "swelling face", "swelling lips", "severe rash"],
+      "trigger_classes": ["*"],
+      "severity": "critical",
+      "title": "Emergency Red-Flag Symptom Reported",
+      "advice": "Chest pain, breathing trouble, or facial swelling can indicate a medical emergency or severe drug reaction. Seek emergency medical care immediately."
+    }
+  ]
+}

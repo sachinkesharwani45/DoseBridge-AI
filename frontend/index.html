@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DoseBridge AI — From Chaotic Prescriptions to Verified Care</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="liquid-bg" aria-hidden="true">
+    <div class="liquid-orb orb-1"></div>
+    <div class="liquid-orb orb-2"></div>
+    <div class="liquid-orb orb-3"></div>
+    <div class="liquid-grid"></div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="top-bar-wrap" role="banner">
+    <div class="container">
+      <div class="top-bar glass-surface">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">
+            <span>Rx</span>
+          </div>
+          <div>
+            <div class="brand-title-row">
+              <h1>DoseBridge AI</h1>
+              <span class="live-chip">Gemini 3.5 Verified</span>
+            </div>
+            <p class="subtitle">The Gemini Life Bridge for Verified Medication &amp; Caregiver Safety</p>
+          </div>
+        </div>
+
+        <div class="a11y-toolbar" role="region" aria-label="Accessibility controls">
+          <button type="button" id="toggle-large-print" class="btn btn-glass" aria-pressed="false">
+            Aa Large Print
+          </button>
+          <button type="button" id="toggle-contrast" class="btn btn-glass" aria-pressed="false">
+            ◐ High Contrast
+          </button>
+          <label class="lang-label glass-pill-select" for="language-select">
+            <span>Language</span>
+            <select id="language-select" name="language">
+              <option value="en" selected>English</option>
+              <option value="hi">Hindi (हिन्दी)</option>
+              <option value="ta">Tamil (தமிழ்)</option>
+              <option value="es">Spanish (Español)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container layout-grid">
+    <!-- Left Column: Unstructured Input -->
+    <section class="card glass-card input-card" aria-labelledby="input-heading">
+      <div class="card-header">
+        <h2 id="input-heading">1. Messy Real-World Input</h2>
+        <button type="button" id="load-sample-btn" class="btn btn-glass-accent btn-sm">
+          ✨ Load Sample Prescription
+        </button>
+      </div>
+      <p class="help-text">
+        Upload a photo of a handwritten prescription, discharge summary, or medicine strip—and/or speak or type a caregiver note.
+      </p>
+
+      <form id="analyze-form" novalidate>
+        <div class="form-group">
+          <label for="rx-image" class="field-label">Prescription or Medicine Strip Photo (JPEG, PNG, WEBP, max 5 MB)</label>
+          <div id="drop-zone" class="drop-zone glass-inset" tabindex="0" role="button" aria-describedby="drop-help">
+            <input id="rx-image" name="image" type="file" accept="image/jpeg,image/png,image/webp" class="sr-only-input" />
+            <div id="drop-placeholder">
+              <div class="upload-icon-ring" aria-hidden="true">📷</div>
+              <strong>Tap to choose a photo</strong> or drag and drop here
+              <p id="drop-help" class="muted">EXIF/GPS metadata is stripped in-memory. Zero data stored.</p>
+            </div>
+            <div id="preview-wrap" class="preview-wrap hidden">
+              <img id="image-preview" alt="Selected prescription preview" />
+              <button type="button" id="clear-image-btn" class="btn btn-glass btn-sm">Remove photo</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="label-row">
+            <label for="caregiver-text" class="field-label">Caregiver Voice / Text Note</label>
+            <button type="button" id="voice-btn" class="btn btn-glass btn-sm" aria-pressed="false">
+              🎙️ Voice Input
+            </button>
+          </div>
+          <textarea
+            id="caregiver-text"
+            name="caregiver_text"
+            class="glass-inset"
+            rows="4"
+            maxlength="4000"
+            placeholder="Example: Mother (68) takes BP pills every morning and feels dizzy tonight. Can she take Dolo and Combiflam together?"
+          ></textarea>
+          <p id="voice-status" class="muted" aria-live="polite"></p>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="submit-btn" class="btn btn-primary-liquid btn-lg">
+            <span class="btn-sheen" aria-hidden="true"></span>
+            <span class="btn-label">Verify &amp; Structure Care Plan</span>
+          </button>
+        </div>
+      </form>
+
+      <div id="error-banner" class="alert alert-critical hidden" role="alert" aria-live="assertive"></div>
+    </section>
+
+    <!-- Right Column: Verified Structured Outputs -->
+    <section class="results-column" aria-labelledby="results-heading">
+      <h2 id="results-heading" class="sr-only">Verified Care Plan Outputs</h2>
+
+      <div id="empty-state" class="card glass-card empty-state">
+        <div class="empty-hero">
+          <div class="pulse-orb" aria-hidden="true">🛡️</div>
+          <div>
+            <h3>3-Gate Verification Pipeline Ready</h3>
+            <p class="help-text">AI structures messy inputs—deterministic clinical rules verify every dose before unlocking actions.</p>
+          </div>
+        </div>
+        <ol class="pipeline-steps">
+          <li>
+            <span class="step-num" aria-hidden="true">01</span>
+            <div>
+              <strong>Gemini Multimodal Extraction</strong>
+              <p>Structures messy prescriptions &amp; voice notes with exact grounding quotes.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">02</span>
+            <div>
+              <strong>Deterministic Pharmacopeia Check</strong>
+              <p>Resolves brand names to active salts, catches duplicate ingredients, and checks daily ceilings.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">03</span>
+            <div>
+              <strong>Safety &amp; Symptom Gate</strong>
+              <p>Locks illegible or interacting medications and generates a clinician clarification form.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div id="loading-state" class="card glass-card loading-state hidden" role="status" aria-live="polite">
+        <div class="liquid-loader" aria-hidden="true">
+          <div class="liquid-ring"></div>
+          <div class="liquid-core"></div>
+        </div>
+        <div class="loading-copy">
+          <p class="loading-title">Analyzing with Gemini &amp; Verifying Clinical Safety...</p>
+          <div class="loading-pills">
+            <span class="load-pill pill-1">1. Multimodal OCR</span>
+            <span class="load-pill pill-2">2. Salt &amp; Dose Rules</span>
+            <span class="load-pill pill-3">3. Safety Lock Gate</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="results-panel" class="hidden">
+        <!-- Trust Banner -->
+        <div id="trust-banner" class="card glass-card trust-banner stagger-1" role="region" aria-label="Verification pipeline summary">
+          <div class="trust-header">
+            <div>
+              <span id="trust-pill" class="trust-pill">VERIFIED</span>
+              <h3 id="trust-title">Verification Complete</h3>
+            </div>
+            <button type="button" id="read-aloud-btn" class="btn btn-glass-accent" aria-pressed="false">
+              🔊 Read Aloud
+            </button>
+          </div>
+          <div id="metrics-row" class="metrics-row"></div>
+          <ul id="checks-list" class="checks-list"></ul>
+        </div>
+
+        <!-- Output 1: Safety Alerts -->
+        <section class="card glass-card stagger-2" aria-labelledby="alerts-heading">
+          <div class="card-header">
+            <h3 id="alerts-heading">1. Verified Safety Alerts</h3>
+          </div>
+          <div id="alerts-container" aria-live="assertive"></div>
+        </section>
+
+        <!-- Output 2: Plain-Language Summary -->
+        <section class="card glass-card stagger-3" aria-labelledby="summary-heading">
+          <h3 id="summary-heading">2. Plain-Language Care Summary</h3>
+          <p id="summary-text" class="summary-text"></p>
+        </section>
+
+        <!-- Output 3: Daily Checklist -->
+        <section class="card glass-card stagger-4" aria-labelledby="checklist-heading">
+          <div class="card-header">
+            <h3 id="checklist-heading">3. Daily Care Checklist</h3>
+            <button type="button" id="export-ics-btn" class="btn btn-glass-accent btn-sm">
+              📅 Export Verified Schedule (.ics)
+            </button>
+          </div>
+          <p class="help-text">Only verified items can be checked off or exported. Locked items require pharmacist or doctor confirmation.</p>
+          <div id="checklist-container"></div>
+        </section>
+
+        <!-- Output 4: Doctor / Pharmacist Clarification Form -->
+        <section class="card glass-card stagger-5" aria-labelledby="clarification-heading">
+          <div class="card-header">
+            <h3 id="clarification-heading">4. Pharmacist / Doctor Clarification Form</h3>
+            <div class="btn-group">
+              <button type="button" id="copy-form-btn" class="btn btn-glass btn-sm">Copy Questions</button>
+              <button type="button" id="print-form-btn" class="btn btn-glass btn-sm">Print Form</button>
+            </div>
+          </div>
+          <div id="clarification-container"></div>
+        </section>
+
+        <footer class="disclaimer-box glass-surface stagger-5" role="note">
+          <strong>Safety Notice:</strong> <span id="disclaimer-text"></span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
